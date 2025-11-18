@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>beans - Where Women Care for Each Other</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="logo-container">
+            <div class="logo-beans">
+                <div class="header-bean"></div>
+                <div class="header-bean"></div>
+                <div class="header-bean"></div>
+                <div class="header-bean"></div>
+            </div>
+            <div class="logo-text">beans</div>
+        </div>
+        
+        <div class="header-nav">
+            <a class="nav-item active">Home</a>
+            <a class="nav-item">Jobs</a>
+            <a class="nav-item">Community</a>
+            <a class="nav-item">Messages</a>
+            <div class="profile-btn">SK</div>
+        </div>
+    </div>
+    
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Left Sidebar -->
+        <div class="left-sidebar">
+            <div class="welcome-card">
+                <div class="welcome-text">Welcome back, bean keeper! 🌱</div>
+                <div class="welcome-subtext">Ready to spill or help carry?</div>
+            </div>
+            
+            <div class="quick-actions">
+                <div class="section-title">Quick Actions</div>
+                <div class="action-btn">
+                    <div class="action-icon" style="background: #ffe5e0;">💬</div>
+                    <span>Spill Your Beans</span>
+                </div>
+                <div class="action-btn">
+                    <div class="action-icon" style="background: #e0f4e5;">💼</div>
+                    <span>Browse Jobs</span>
+                </div>
+                <div class="action-btn">
+                    <div class="action-icon" style="background: #fff0d6;">📸</div>
+                    <span>Share Moments</span>
+                </div>
+                <div class="action-btn">
+                    <div class="action-icon" style="background: #e5f0ff;">🎯</div>
+                    <span>Find Support</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Main Feed -->
+        <div class="main-feed">
+            <!-- Tab Switcher -->
+            <div class="tab-switcher">
+                <div class="tab active" onclick="switchTab('all')">All Posts</div>
+                <div class="tab" onclick="switchTab('jobs')">Jobs</div>
+                <div class="tab" onclick="switchTab('photos')">Photos</div>
+            </div>
+            
+            <!-- Post Composer -->
+            <div class="post-composer">
+                <textarea class="composer-input" placeholder="What beans are you carrying today? Spill them here..."></textarea>
+                <div class="composer-actions">
+                    <div class="composer-icons">
+                        <button class="icon-btn" title="Add photo">📸</button>
+                        <button class="icon-btn" title="Add poll">📊</button>
+                        <button class="icon-btn" title="Add location">📍</button>
+                    </div>
+                    <button class="spill-btn">Spill Your Beans</button>
+                </div>
+            </div>
+            
+            <!-- All Posts Feed -->
+            <div class="feed-content active" id="all-feed">
+                <!-- Regular Post -->
+                <div class="post-card">
+                    <div class="post-header">
+                        <div class="post-avatar">MK</div>
+                        <div class="post-user-info">
+                            <div class="post-username">Maya K.</div>
+                            <div class="post-time">2 hours ago</div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        Should I text my ex? He just reached out after 3 months saying he "misses talking to me" 😭
+                    </div>
+                    <div class="post-actions">
+                        <div class="post-action">💬 24 responses</div>
+                        <div class="post-action">🤝 Take care of this</div>
+                        <div class="post-action">🔖 Keep</div>
+                    </div>
+                </div>
+                
+                <!-- Job Post -->
+                <div class="job-card">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-badge">via WiCys</div>
+                        </div>
+                    </div>
+                    <div class="job-title">Senior Security Analyst</div>
+                    <div class="job-company">CyberSafe Technologies</div>
+                    <div class="job-location">📍 Remote (US) • 💰 $95k-$125k</div>
+                    <div class="job-tags">
+                        <span class="job-tag">Cybersecurity</span>
+                        <span class="job-tag">Remote</span>
+                        <span class="job-tag">Full-time</span>
+                        <span class="job-tag">Women-led</span>
+                    </div>
+                    <div class="job-footer">
+                        <div class="job-source">Posted 1 day ago</div>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+                </div>
+                
+                <!-- Photo Post -->
+                <div class="post-card">
+                    <div class="post-header">
+                        <div class="post-avatar" style="background: linear-gradient(135deg, #d4a76a 0%, #c99451 100%);">AR</div>
+                        <div class="post-user-info">
+                            <div class="post-username">Aisha R.</div>
+                            <div class="post-time">5 hours ago</div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        Finally took that vacation I've been putting off for 2 years! Sometimes you just need to spill the work beans and prioritize yourself. 🌴✨
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=600&h=400&fit=crop" alt="Beach vacation" class="post-image">
+                    <div class="post-actions">
+                        <div class="post-action">❤️ 156</div>
+                        <div class="post-action">💬 23</div>
+                        <div class="post-action">🔖 Keep</div>
+                    </div>
+                </div>
+                
+                <!-- Support Post -->
+                <div class="post-card">
+                    <div class="post-header">
+                        <div class="post-avatar" style="background: linear-gradient(135deg, #c97d60 0%, #b36b51 100%);">JL</div>
+                        <div class="post-user-info">
+                            <div class="post-username">Jessica L.</div>
+                            <div class="post-time">8 hours ago</div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        Got passed over for promotion again. My male colleague with less experience got it. I'm trying not to cry at my desk right now. How do you all deal with this?
+                    </div>
+                    <div class="post-actions">
+                        <div class="post-action">💬 47 responses</div>
+                        <div class="post-action">🤝 I took care of it</div>
+                        <div class="post-action">🔖 Keep</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Jobs Feed -->
+            <div class="feed-content" id="jobs-feed">
+                <div class="job-card">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-badge">via Women Who Code</div>
+                        </div>
+                    </div>
+                    <div class="job-title">Full Stack Developer</div>
+                    <div class="job-company">TechInnovate Inc.</div>
+                    <div class="job-location">📍 San Francisco, CA • 💰 $110k-$140k</div>
+                    <div class="job-tags">
+                        <span class="job-tag">JavaScript</span>
+                        <span class="job-tag">React</span>
+                        <span class="job-tag">Node.js</span>
+                        <span class="job-tag">Hybrid</span>
+                    </div>
+                    <div class="job-footer">
+                        <div class="job-source">Posted 3 hours ago</div>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+                </div>
+                
+                <div class="job-card">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-badge">via Lean In</div>
+                        </div>
+                    </div>
+                    <div class="job-title">Product Manager</div>
+                    <div class="job-company">CloudVentures</div>
+                    <div class="job-location">📍 Remote (Global) • 💰 $130k-$160k</div>
+                    <div class="job-tags">
+                        <span class="job-tag">Product Strategy</span>
+                        <span class="job-tag">Remote</span>
+                        <span class="job-tag">SaaS</span>
+                        <span class="job-tag">Leadership</span>
+                    </div>
+                    <div class="job-footer">
+                        <div class="job-source">Posted 1 day ago</div>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photos Feed -->
+            <div class="feed-content" id="photos-feed">
+                <div class="post-card">
+                    <div class="post-header">
+                        <div class="post-avatar" style="background: linear-gradient(135deg, #7fa883 0%, #6b9170 100%);">SM</div>
+                        <div class="post-user-info">
+                            <div class="post-username">Sarah M.</div>
+                            <div class="post-time">1 hour ago</div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        My workspace setup is finally complete! After months of working from my couch, I invested in myself. 💻✨
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&h=400&fit=crop" alt="Workspace" class="post-image">
+                    <div class="post-actions">
+                        <div class="post-action">❤️ 89</div>
+                        <div class="post-action">💬 12</div>
+                        <div class="post-action">🔖 Keep</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Right Sidebar -->
+        <div class="right-sidebar">
+            <div class="trending-card">
+                <div class="section-title">Trending Topics</div>
+                <div class="trending-item">
+                    <div class="trending-topic">#WorkLifeBalance</div>
+                    <div class="trending-count">2.3k beans spilled</div>
+                </div>
+                <div class="trending-item">
+                    <div class="trending-topic">#CareerGrowth</div>
+                    <div class="trending-count">1.8k beans spilled</div>
+                </div>
+                <div class="trending-item">
+                    <div class="trending-topic">#MentalHealthMatters</div>
+                    <div class="trending-count">1.5k beans spilled</div>
+                </div>
+                <div class="trending-item">
+                    <div class="trending-topic">#RemoteWork</div>
+                    <div class="trending-count">1.2k beans spilled</div>
+                </div>
+            </div>
+            
+            <div class="support-card">
+                <div class="support-title">Remember, bean keeper...</div>
+                <div class="support-text">
+                    You don't have to carry everything alone. This community is here to say "I took care of it" when you need us most. 💚
+                </div>
+            </div>
+            
+            <div class="trending-card">
+                <div class="section-title">Partner Organizations</div>
+                <div class="trending-item">
+                    <div class="trending-topic">WiCys</div>
+                    <div class="trending-count">142 jobs available</div>
+                </div>
+                <div class="trending-item">
+                    <div class="trending-topic">Women Who Code</div>
+                    <div class="trending-count">89 jobs available</div>
+                </div>
+                <div class="trending-item">
+                    <div class="trending-topic">Lean In</div>
+                    <div class="trending-count">67 jobs available</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
