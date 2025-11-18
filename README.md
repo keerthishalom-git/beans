@@ -4,16 +4,6 @@
 
 A social platform where women support each other through life's challenges, find career opportunities, and share authentic moments.
 
-## 🚀 Quick Start
-
-### Local Development
-
-1. **Clone or Download** this repository
-2. **Open** `index.html` in your browser
-3. That's it! The site is fully functional with static files.
-
-### Deploy to GitHub Pages
-
 1. **Create a new repository** on GitHub
 2. **Upload these files**:
    - `index.html`
@@ -30,7 +20,7 @@ A social platform where women support each other through life's challenges, find
 
 ### Deploy to Vercel
 
-1. **Install Vercel CLI** (optional):
+1. **Install Vercel CLI**
    ```bash
    npm i -g vercel
    ```
@@ -144,5 +134,6 @@ beans is designed to be the daily destination for women seeking authentic commun
 **Ready to build something amazing?** 🚀
 
 For questions or support, reach out to the beans team.
+
 
 *"I took care of it."* 💚
