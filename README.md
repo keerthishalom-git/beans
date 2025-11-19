@@ -4,38 +4,6 @@
 
 A social platform where women support each other through life's challenges, find career opportunities, and share authentic moments.
 
-1. **Create a new repository** on GitHub
-2. **Upload these files**:
-   - `index.html`
-   - `styles.css`
-   - `script.js`
-   - `README.md`
-3. **Enable GitHub Pages**:
-   - Go to repository Settings
-   - Scroll to "Pages" section
-   - Select branch: `main`
-   - Select folder: `/ (root)`
-   - Click Save
-4. Your site will be live at: `https://yourusername.github.io/repository-name`
-
-### Deploy to Vercel
-
-1. **Install Vercel CLI**
-   ```bash
-   npm i -g vercel
-   ```
-
-2. **Push to GitHub** first, then:
-   - Go to [vercel.com](https://vercel.com)
-   - Click "New Project"
-   - Import your GitHub repository
-   - Click "Deploy"
-
-3. **Or deploy directly** via CLI:
-   ```bash
-   vercel
-   ```
-
 ## 📁 File Structure
 
 ```
@@ -50,7 +18,7 @@ beans/
 
 - ✨ Animated bouncing beans logo
 - 💬 Post composer for sharing thoughts
-- 💼 Job board integration (ready for API)
+- 💼 Job board integration
 - 📸 Photo sharing capability
 - 🔄 Tab switching (All Posts, Jobs, Photos)
 - 📱 Responsive design
@@ -101,19 +69,11 @@ This is a **static frontend prototype**. To make it fully functional, you'll nee
 - **Storage**: AWS S3 or Cloudinary (for images)
 - **Authentication**: Auth0, Firebase Auth, or JWT
 
-### API Integration Opportunities:
+### API Integration
 - WiCys Job Board API
 - Women Who Code API
 - Lean In Opportunities
 - Custom partner integrations
-
-## 🤝 Contributing
-
-This is a prototype for demonstration. To contribute:
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull review
 
 ## 📝 License
 
@@ -129,11 +89,10 @@ beans is designed to be the daily destination for women seeking authentic commun
 - Collective strength through shared experiences
 - Safe space for vulnerability without judgment
 
----
-
 **Ready to build something amazing?** 🚀
 
 For questions or support, reach out to the beans team.
 
 
 *"I took care of it."* 💚
+
